@@ -1,10 +1,10 @@
 # AddonSync Wiki - Home
 
-[[https://github.com/RogueScholar/service.addonsync/raw/master/icon.png|alt=AddonSync Logo]]
+[[https://github.com/RogueScholar/service.addonsync/raw/main/resources/icon.png|alt=AddonSync Logo]]
 
 ## Introduction
 
-You can install this addon from the following zip file: [service.addonsync-master.zip](https://github.com/RogueScholar/service.addonsync/archive/master.zip)
+You can install this addon from the following zip file: [service.addonsync-main.zip](https://github.com/RogueScholar/service.addonsync/archive/refs/heads/main.zip)
 
 The AddonSync service allows you to set one of your Kodi installations as the
 "Master" and have all the other installations (referred to as "Slaves")
